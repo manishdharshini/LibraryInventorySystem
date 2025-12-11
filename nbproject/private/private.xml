@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/ELCOT/Documents/NetBeansProjects/LibraryInventorySystems/src/libraryapp/LibraryManagementApps.java</file>
+            <file>file:/C:/Users/ELCOT/Documents/NetBeansProjects/LibraryInventorySystems/src/libraryapp/InvalidBookIdException.java</file>
+            <file>file:/C:/Users/ELCOT/Documents/NetBeansProjects/LibraryInventorySystems/src/libraryapp/Borrowable.java</file>
+            <file>file:/C:/Users/ELCOT/Documents/NetBeansProjects/LibraryInventorySystems/src/libraryapp/BookNotAvailableException.java</file>
+            <file>file:/C:/Users/ELCOT/Documents/NetBeansProjects/LibraryInventorySystems/src/libraryapp/BookCollection.java</file>
+            <file>file:/C:/Users/ELCOT/Documents/NetBeansProjects/LibraryInventorySystems/src/libraryapp/Member.java</file>
+            <file>file:/C:/Users/ELCOT/Documents/NetBeansProjects/LibraryInventorySystems/src/libraryapp/LibraryItem.java</file>
+            <file>file:/C:/Users/ELCOT/Documents/NetBeansProjects/LibraryInventorySystems/src/libraryapp/LibraryApp.java</file>
+            <file>file:/C:/Users/ELCOT/Documents/NetBeansProjects/LibraryInventorySystems/src/libraryapp/Book.java</file>
+            <file>file:/C:/Users/ELCOT/Documents/NetBeansProjects/LibraryInventorySystems/src/libraryapp/BorrowTask.java</file>
+        </group>
+    </open-files>
+</project-private>
